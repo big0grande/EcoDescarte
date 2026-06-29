@@ -1,0 +1,472 @@
+/* ========================================
+   1400px
+======================================== */
+
+@media (max-width: 1400px) {
+
+    .container {
+        max-width: 1200px;
+    }
+
+    .hero-content {
+        gap: var(--space-32);
+    }
+
+    .tips-grid {
+        gap: var(--space-16);
+    }
+}
+
+/* ========================================
+   1200px
+======================================== */
+
+@media (max-width: 1200px) {
+
+    .container {
+        padding-left: 24px;
+        padding-right: 24px;
+    }
+
+    .hero-text h1 {
+        font-size: 42px;
+    }
+
+    .hero-image img {
+        max-width: 450px;
+    }
+
+    .content-section .container {
+        gap: var(--space-24);
+    }
+
+    .map-section {
+        width: 60%;
+    }
+
+    .sidebar {
+        width: 40%;
+    }
+
+    .footer .container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+/* ========================================
+   992px
+======================================== */
+
+@media (max-width: 992px) {
+
+    /* ==============================
+       HEADER
+    ============================== */
+
+    .header {
+        height: auto;
+        padding-top: var(--space-16);
+        padding-bottom: var(--space-16);
+    }
+
+    .header .container {
+        flex-wrap: wrap;
+        justify-content: center;
+
+        gap: var(--space-16);
+    }
+
+    .navigation {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    /* ==============================
+       HERO
+    ============================== */
+
+    .hero-section {
+        min-height: auto;
+    }
+
+    .hero-content {
+        grid-template-columns: 1fr;
+
+        text-align: center;
+    }
+
+    .hero-text {
+        align-items: center;
+    }
+
+    .hero-text h1 {
+        font-size: 38px;
+
+        max-width: 100%;
+    }
+
+    .hero-text p {
+        max-width: 100%;
+    }
+
+    .hero-actions {
+        justify-content: center;
+    }
+.hero-image{
+
+    order:-1;
+
+    display:flex;
+
+    justify-content:center;
+
+    width:100%;
+
+    max-width:560px;
+
+    height:auto;
+
+    border-radius:24px;
+
+    border:4px solid #ffffff;
+
+    box-shadow:0 20px 45px rgba(0,0,0,.12);
+
+    transition:transform .3s ease;
+
+}
+
+    .hero-image:hover{
+
+        transform:scale(1.02);
+
+    }
+
+    /* ==============================
+       CONTENT SECTION
+    ============================== */
+
+    .content-section .container {
+        flex-direction: column;
+    }
+
+    .map-section {
+        width: 100%;
+    }
+
+    .sidebar {
+        width: 100%;
+    }
+
+    #map {
+        height: 550px;
+    }
+
+    /* ==============================
+       TIPS
+    ============================== */
+
+    .tips-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    /* ==============================
+       FOOTER
+    ============================== */
+
+    .footer .container {
+        grid-template-columns: 1fr;
+    }
+
+    .footer-about,
+    .footer-links,
+    .footer-technologies,
+    .footer-bottom {
+        text-align: center;
+    }
+}
+
+
+/* ========================================
+   768px
+======================================== */
+
+@media (max-width: 768px) {
+
+    /* ==============================
+       CONTAINER
+    ============================== */
+
+    .container {
+        padding-left: var(--container-padding-mobile);
+        padding-right: var(--container-padding-mobile);
+    }
+
+    /* ==============================
+       HERO
+    ============================== */
+
+    .hero-section {
+        padding-top: var(--space-32);
+        padding-bottom: var(--space-32);
+    }
+
+    .hero-text h1 {
+        font-size: 32px;
+    }
+
+    .hero-text p {
+        font-size: 16px;
+    }
+
+    .hero-image img {
+        max-width: 320px;
+    }
+
+    /* ==============================
+       SEARCH
+    ============================== */
+
+    .search-bar {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .search-button {
+        width: 100%;
+    }
+
+    /* ==============================
+       FILTERS
+    ============================== */
+
+    .filters-list {
+        justify-content: center;
+    }
+
+    .filter-chip {
+        width: 100%;
+    }
+
+    /* ==============================
+       MAP
+    ============================== */
+
+    #map {
+        height: 450px;
+    }
+
+    /* ==============================
+       CARDS
+    ============================== */
+
+    .ecopoint-card {
+        padding: var(--space-16);
+    }
+
+    .card-header {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .card-footer {
+        flex-direction: column;
+    }
+
+    .details-button,
+    .route-button {
+        width: 100%;
+    }
+
+    /* ==============================
+       MODAL
+    ============================== */
+
+    .modal-overlay {
+        padding: var(--space-16);
+    }
+
+    .modal-content {
+        max-width: 100%;
+    }
+
+    .modal-header,
+    .modal-body,
+    .modal-footer {
+        padding: var(--space-16);
+    }
+
+    .modal-footer {
+        flex-direction: column;
+    }
+
+    /* ==============================
+       TIPS
+    ============================== */
+
+    .tips-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* ========================================
+   576px
+======================================== */
+
+@media (max-width: 576px) {
+
+    /* ==============================
+       HEADER
+    ============================== */
+
+    .logo-title {
+        font-size: 24px;
+    }
+
+    .navigation {
+        gap: var(--space-12);
+    }
+
+    .nav-link {
+        font-size: 14px;
+    }
+
+    .location-button {
+        width: 100%;
+    }
+
+    /* ==============================
+       HERO
+    ============================== */
+
+    .hero-text h1 {
+        font-size: 28px;
+    }
+
+    .hero-actions {
+        flex-direction: column;
+        width: 100%;
+    }
+
+    .hero-primary-button,
+    .hero-secondary-button {
+        width: 100%;
+        min-width: unset;
+    }
+
+    /* ==============================
+       SEARCH
+    ============================== */
+
+    .search-bar {
+        padding: var(--space-12);
+    }
+
+    .search-input {
+        width: 100%;
+    }
+
+    /* ==============================
+       MAP
+    ============================== */
+
+    #map {
+        height: 380px;
+    }
+
+    /* ==============================
+       MODAL
+    ============================== */
+
+    .modal-content {
+        border-radius: var(--radius-lg);
+    }
+
+    /* ==============================
+       FOOTER
+    ============================== */
+
+    .footer {
+        padding-top: var(--space-48);
+    }
+
+    .footer h3 {
+        font-size: 18px;
+    }
+}
+
+/* ========================================
+   360px
+======================================== */
+
+@media (max-width: 360px) {
+
+    /* ==============================
+       HEADER
+    ============================== */
+
+    .navigation {
+        flex-direction: column;
+    }
+
+    /* ==============================
+       HERO
+    ============================== */
+
+    .hero-text h1 {
+        font-size: 24px;
+    }
+
+    .hero-text p {
+        font-size: 14px;
+    }
+
+    .hero-image img {
+        max-width: 260px;
+    }
+
+    /* ==============================
+       FILTERS
+    ============================== */
+
+    .filter-chip {
+        font-size: 13px;
+        padding: 10px 14px;
+    }
+
+    /* ==============================
+       MAP
+    ============================== */
+
+    #map {
+        height: 320px;
+    }
+
+    /* ==============================
+       CARDS
+    ============================== */
+
+    .ecopoint-card {
+        padding: var(--space-12);
+    }
+
+    .card-title {
+        font-size: 18px;
+    }
+
+    /* ==============================
+       MODAL
+    ============================== */
+
+    .modal-header h2 {
+        font-size: 22px;
+    }
+
+    /* ==============================
+       FOOTER
+    ============================== */
+
+    .footer {
+        padding-bottom: var(--space-24);
+    }
+} 

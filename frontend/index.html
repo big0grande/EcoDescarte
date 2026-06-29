@@ -1,0 +1,587 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <title>EcoDescarte</title>
+
+    <link
+    rel="stylesheet"
+    href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"/>
+
+    <link
+        rel="stylesheet"
+        href="./css/variables.css"
+    >
+
+    <link
+        rel="stylesheet"
+        href="./css/style.css"
+    >
+
+    <link
+        rel="stylesheet"
+        href="./css/responsive.css"
+    >
+    <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+    />
+    <link
+    rel="icon"
+    type="image/svg+xml"
+    href="./assets/images/favicon.svg"
+    />
+</head>
+
+<body>
+
+    <header class="header">
+
+        <div class="container">
+
+            <div class="logo-area">
+
+                <a
+                    href="#hero"
+                    class="logo-link"
+                    aria-label="Página inicial EcoDescarte"
+                >
+
+                    <img
+                        src="./assets/images/logo-ecodescarte.png"
+                        alt="EcoDescarte"
+                        class="logo-image"
+                    >
+
+                </a>
+
+            </div>
+
+            <nav class="navigation">
+
+                <a href="#hero" class="nav-link">
+                    Início
+                </a>
+
+                <a href="#search" class="nav-link">
+                    Pesquisa
+                </a>
+
+                <a href="#map-section" class="nav-link">
+                    Mapa
+                </a>
+
+                <a href="#tips-section" class="nav-link">
+                    Educação
+                </a>
+
+            </nav>
+
+          <div class="header-actions">
+
+            <button
+                type="button"
+                class="location-button"
+                aria-label="Usar localização"
+            >
+
+                <i class="fa-solid fa-location-crosshairs"></i>
+
+                Minha Localização
+
+            </button>
+
+        </div>
+
+        </div>
+
+    </header>
+
+    <main>
+
+        <section
+            id="hero"
+            class="hero-section"
+        >
+
+            <div class="container">
+
+                <div class="hero-content">
+
+                    <div class="hero-text">
+
+                        <h1>
+                            Encontre pontos de descarte de lixo eletrônico
+                        </h1>
+
+                        <p>
+                            O EcoDescarte ajuda você a localizar ecopontos para o descarte correto de equipamentos eletrônicos, contribuindo para a preservação do meio ambiente e incentivando práticas sustentáveis.
+                        </p>
+
+                        <div class="hero-actions">
+
+                            <a
+                                href="#search"
+                                class="hero-primary-button"
+                            >
+                                Encontrar Ecopontos
+                            </a>
+
+                            <a
+                                href="#tips-section"
+                                class="hero-secondary-button"
+                            >
+                                Educação Ambiental
+                            </a>
+
+                        </div>
+
+                    </div>
+
+                    <div class="hero-image">
+
+                        <img
+                            src="./assets/images/hero-image.webp"
+                            alt="Ilustração ambiental"
+                        >
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <section
+            id="search"
+            class="search-section"
+        >
+
+            <div class="container">
+
+                <div class="search-bar">
+
+                    <span class="search-icon">
+                       <i class="fa-solid fa-magnifying-glass"></i>
+                    </span>
+
+                    <label
+                        for="search-input"
+                        class="sr-only"
+                    >
+                        Pesquisar ecoponto
+                    </label>
+
+                    <input
+                        type="text"
+                        id="search-input"
+                        class="search-input"
+                        placeholder="Pesquisar por nome, bairro ou endereço"
+                        aria-label="Pesquisar ecoponto"
+                    >
+
+                    <button
+                        class="search-button"
+                        type="button"
+                    >
+                        <i class="fa-solid fa-magnifying-glass"></i>
+                        Buscar
+                    </button>
+
+                </div>
+
+            </div>
+
+        </section>
+
+                <section class="filters-section">
+
+            <div class="container">
+
+                
+                <div class="filters-list">
+
+                    <button
+                        class="filter-chip"
+                        data-category="celulares"
+                    >
+                        Celulares
+                    </button>
+
+                    <button
+                        class="filter-chip"
+                        data-category="pilhas"
+                    >
+                        Pilhas
+                    </button>
+
+                    <button
+                        class="filter-chip"
+                        data-category="baterias"
+                    >
+                        Baterias
+                    </button>
+
+                    <button
+                        class="filter-chip"
+                        data-category="computadores"
+                    >
+                        Computadores
+                    </button>
+
+                    <button
+                        class="filter-chip"
+                        data-category="notebooks"
+                    >
+                        Notebooks
+                    </button>
+
+                    <button
+                        class="filter-chip"
+                        data-category="monitores"
+                    >
+                        Monitores
+                    </button>
+
+                    <button
+                        class="filter-chip"
+                        data-category="cabos"
+                    >
+                        Cabos
+                    </button>
+
+                    <button
+                        class="filter-chip"
+                        data-category="carregadores"
+                    >
+                        Carregadores
+                    </button>
+
+                    <button
+                        class="filter-chip"
+                        data-category="impressoras"
+                    >
+                        Impressoras
+                    </button>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <section
+            id="map-section"
+            class="content-section"
+        >
+
+            <div class="container">
+
+                <div class="map-section">
+
+                    <div class="map-header">
+
+                        <h2>
+                            <i class="fa-solid fa-map-location-dot"></i>
+                            Mapa de Ecopontos
+                        </h2>
+
+                    </div>
+
+                    <div class="map-container">
+
+                        <div id="map"></div>
+
+                    </div>
+
+                    <div class="map-legend">
+
+                        <p>
+                            Ecopontos cadastrados
+                        </p>
+
+                    </div>
+
+                </div>
+
+                <aside class="sidebar">
+
+                    <div class="sidebar-header">
+
+                        <h2>
+                            <i class="fa-solid fa-location-dot"></i>
+                            Ecopontos
+                        </h2>
+
+                    </div>
+
+                    <div class="result-counter">
+
+                        <span>
+                            0 resultados
+                        </span>
+
+                    </div>
+
+                    <div class="ecopoint-list">
+
+                    </div>
+
+                </aside>
+
+            </div>
+
+        </section>
+
+                <section
+            id="tips-section"
+            class="tips-section"
+        >
+
+            <div class="container">
+
+                <h2>
+                    Educação Ambiental
+                </h2>
+
+                <div class="tips-grid">
+
+                    <article class="tip-card">
+
+                        <h3>
+                            <i class="fa-solid fa-recycle"></i> Descarte Correto
+                        </h3>
+
+                        <p>
+                            Equipamentos eletrônicos contêm materiais que podem ser reciclados e reutilizados. Utilize ecopontos para garantir um descarte seguro e ambientalmente responsável.
+                        </p>
+
+                    </article>
+
+                    <article class="tip-card">
+
+                        <h3>
+                            <i class="fa-solid fa-leaf"></i> Sustentabilidade
+                        </h3>
+
+                        <p>
+                            A reciclagem de resíduos eletrônicos reduz a extração de recursos naturais, diminui a poluição e contribui para uma economia mais sustentável.
+                        </p>
+
+                    </article>
+
+                    <article class="tip-card">
+
+                        <h3>
+                            <i class="fa-solid fa-battery-half"></i> Resíduos Eletrônicos
+                        </h3>
+
+                        <p>
+                            Pilhas, baterias e equipamentos eletrônicos podem liberar substâncias nocivas ao meio ambiente quando descartados incorretamente. Faça o descarte em locais apropriados.
+                        </p>
+
+                    </article>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <section
+            id="contact-section"
+            class="contact-section"
+        >
+
+            <div class="container">
+
+                <h2>
+
+                    Encontrou um novo ponto de descarte?
+
+                </h2>
+
+                <p class="section-description">
+
+                    Caso conheça um local que receba resíduos eletrônicos e ainda não esteja cadastrado na plataforma, entre em contato conosco. Após a verificação das informações, o ponto poderá ser incluído no EcoDescarte.
+
+                </p>
+
+                <div class="contact-card">
+
+                    <i class="fa-solid fa-envelope"></i>
+
+                    <h3>
+
+                        Solicite um Cadastro
+
+                    </h3>
+
+                    <p>
+
+                        contato@ecodescarte.com.br
+
+                    </p>
+
+                    <a
+
+                        href="mailto:contato@ecodescarte.com.br"
+
+                        class="primary-button"
+
+                    >
+
+                        Enviar E-mail
+
+                    </a>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <div class="modal-overlay">
+
+        <div class="modal-content">
+
+            <div class="modal-header">
+
+                <h2>
+                    Detalhes do Ecoponto
+                </h2>
+
+                <button
+                    type="button"
+                    class="modal-close"
+                    aria-label="Fechar"
+                >
+                    <i class="fa-solid fa-xmark"></i>
+                </button>
+
+            </div>
+
+            <div class="modal-body">
+
+            </div>
+
+            <div class="modal-footer"></div>
+
+        </div>
+
+    </div>
+
+  <footer class="footer">
+
+    <div class="container">
+
+        <div class="footer-content">
+
+            <div class="footer-column">
+
+                <h3>
+
+                    <i class="fa-solid fa-recycle"></i>
+
+                    EcoDescarte
+
+                </h3>
+
+                <p>
+
+                    Plataforma desenvolvida para facilitar a localização de pontos de descarte de resíduos eletrônicos e incentivar práticas sustentáveis.
+
+                </p>
+
+            </div>
+
+            <div class="footer-column">
+
+                <h3>
+
+                    <i class="fa-solid fa-address-book"></i>
+
+                    Contato
+
+                </h3>
+
+                <ul>
+
+                    <li>
+
+                        <i class="fa-solid fa-phone"></i>
+
+                        (69) 99999-9999
+
+                    </li>
+
+                    <li>
+
+                        <i class="fa-regular fa-envelope"></i>
+
+                        contato@ecodescarte.com.br
+
+                    </li>
+
+                    <li>
+
+                        <i class="fa-brands fa-instagram"></i>
+
+                        @ecodescarte
+
+                    </li>
+
+                </ul>
+
+            </div>
+
+            <div class="footer-column">
+
+                <h3>
+
+                    Sobre
+
+                </h3>
+
+                <p>
+
+                    Projeto acadêmico desenvolvido com o objetivo de incentivar o descarte correto de resíduos eletrônicos por meio da tecnologia.
+
+                </p>
+
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+
+            <p>
+
+                © 2026 EcoDescarte • Projeto acadêmico.
+
+            </p>
+
+        </div>
+
+    </div>
+
+</footer>
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+
+    <script src="./js/utils.js"></script>
+    <script src="./js/api.js"></script>
+    <script src="./js/filters.js"></script>
+    <script src="./js/dom.js"></script>
+    <script src="./js/map.js"></script>
+    <script src="./js/script.js"></script>
+
+</body>
+</html>

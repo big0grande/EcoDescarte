@@ -1,0 +1,137 @@
+:root {
+
+    /* =========================
+       CORES OFICIAIS
+    ========================= */
+
+    --color-primary: #2E7D32;
+    --color-secondary: #43A047;
+    --color-accent: #A5D6A7;
+
+    --color-background: #F8F9F5;
+    --color-surface: #FFFFFF;
+
+    --color-gray-light: #ECEFF1;
+    --color-gray-medium: #B0BEC5;
+
+    --color-text-primary: #263238;
+    --color-text-secondary: #546E7A;
+
+    --color-success: #2E7D32;
+    --color-danger: #D32F2F;
+
+    --color-overlay: rgba(0, 0, 0, 0.50);
+
+    /* =========================
+       TIPOGRAFIA
+    ========================= */
+
+    --font-primary: "Inter", "Roboto", sans-serif;
+
+    --font-size-h1: 48px;
+    --font-size-h2: 32px;
+    --font-size-h3: 22px;
+
+    --font-size-body: 16px;
+    --font-size-caption: 14px;
+
+    --font-weight-regular: 400;
+    --font-weight-semi-bold: 600;
+    --font-weight-bold: 700;
+
+    --line-height-body: 1.6;
+
+    /* =========================
+       ESPAÇAMENTOS
+    ========================= */
+
+    --space-4: 4px;
+    --space-8: 8px;
+    --space-12: 12px;
+    --space-16: 16px;
+    --space-24: 24px;
+    --space-32: 32px;
+    --space-48: 48px;
+    --space-64: 64px;
+    --space-96: 96px;
+
+    --section-spacing-min: 80px;
+    --section-spacing-max: 120px;
+
+    /* =========================
+       CONTAINER
+    ========================= */
+
+    --container-width: 1400px;
+
+    --container-padding-desktop: 32px;
+    --container-padding-mobile: 16px;
+
+    /* =========================
+       BORDAS
+    ========================= */
+
+    --radius-sm: 8px;
+    --radius-md: 12px;
+    --radius-lg: 16px;
+    --radius-xl: 24px;
+    --radius-pill: 999px;
+
+    /* =========================
+       SOMBRAS
+    ========================= */
+
+    --shadow-card:
+        0 4px 12px rgba(0, 0, 0, 0.08);
+
+    --shadow-card-hover:
+        0 8px 20px rgba(0, 0, 0, 0.12);
+
+    --shadow-modal:
+        0 20px 60px rgba(0, 0, 0, 0.20);
+
+    --shadow-header:
+        0 2px 10px rgba(0, 0, 0, 0.08);
+
+    /* =========================
+       TRANSIÇÕES
+    ========================= */
+
+    --transition-fast: 0.2s ease;
+    --transition-normal: 0.3s ease;
+
+    /* =========================
+       HEADER
+    ========================= */
+
+    --header-height: 80px;
+
+    /* =========================
+       HERO
+    ========================= */
+
+    --hero-height: 500px;
+
+    /* =========================
+       MAPA
+    ========================= */
+
+    --map-height: 650px;
+
+    /* =========================
+       MODAL
+    ========================= */
+
+    --modal-width: 700px;
+
+    /* =========================
+       Z-INDEX
+    ========================= */
+
+    --z-base: 1;
+    --z-header: 100;
+    --z-dropdown: 200;
+    --z-modal: 500;
+    --z-overlay: 400;
+    --z-tooltip: 600;
+}
