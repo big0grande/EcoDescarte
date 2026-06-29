@@ -1,0 +1,102 @@
+[{
+  "_id": {
+    "$oid": "6a429179c18fb177b89c8365"
+  },
+  "name": "Green Eletron",
+  "address": "R. Sen. Artur Cezai, 435",
+  "district": "Jardim Aurélio Bernardi",
+  "city": "Ji-Paraná",
+  "state": "RO",
+  "phone": "(69) 99999-1003",
+  "openingHours": "08h às 18h",
+  "description": "Ponto de recebimento de eletroeletrônicos.",
+  "guidelines": "Remova dados pessoais antes do descarte.",
+  "acceptedItems": [
+    "Celulares",
+    "Pilhas",
+    "Baterias",
+    "Computadores",
+    "Notebooks",
+    "Monitores",
+    "Cabos",
+    "Carregadores"
+  ],
+  "latitude": -10.862322493842138,
+  "longitude": -61.96579811939226,
+  "status": "ABERTO"
+},
+{
+  "_id": {
+    "$oid": "6a4291d4c18fb177b89c8368"
+  },
+  "name": "Contêiner para Lixos Recicláveis",
+  "address": "Bairro Centro",
+  "district": "Centro",
+  "city": "Ji-Paraná",
+  "state": "RO",
+  "phone": "(69) 99999-1001",
+  "openingHours": "Aberto 24 horas",
+  "description": "Contêiner destinado ao descarte de pequenos resíduos recicláveis e eletroeletrônicos de pequeno porte.",
+  "guidelines": "Descarte apenas materiais permitidos e mantenha o local limpo. Não descarte resíduos orgânicos ou materiais perigosos.",
+  "acceptedItems": [
+    "Pilhas",
+    "Baterias",
+    "Cabos",
+    "Carregadores"
+  ],
+  "latitude": -10.875769610995125,
+  "longitude": -61.95284843329604,
+  "status": "ABERTO"
+},
+{
+  "_id": {
+    "$oid": "6a4291e0c18fb177b89c836a"
+  },
+  "name": "Ecoponto UNIR",
+  "address": "R. Santa Luzia, 231",
+  "district": "Novo",
+  "city": "Ji-Paraná",
+  "state": "RO",
+  "phone": "(69) 99999-1002",
+  "openingHours": "07h às 21h",
+  "description": "Ponto de coleta de resíduos eletroeletrônicos localizado nas dependências da Universidade Federal de Rondônia (UNIR).",
+  "guidelines": "Entregue os equipamentos limpos e, sempre que possível, remova dados pessoais antes do descarte.",
+  "acceptedItems": [
+    "Celulares",
+    "Computadores",
+    "Notebooks",
+    "Monitores",
+    "Cabos",
+    "Carregadores",
+    "Impressoras"
+  ],
+  "latitude": -10.87956259398282,
+  "longitude": -61.96941375667857,
+  "status": "ABERTO"
+},
+{
+  "_id": {
+    "$oid": "6a4291ebc18fb177b89c836c"
+  },
+  "name": "Ecoponto CEDEL",
+  "address": "R. Caucheiro, 246",
+  "district": "Cafezinho",
+  "city": "Ji-Paraná",
+  "state": "RO",
+  "phone": "(69) 99999-1004",
+  "openingHours": "08h às 17h",
+  "description": "Ponto destinado ao recebimento de equipamentos eletroeletrônicos para reciclagem e descarte ambientalmente adequado.",
+  "guidelines": "Não descarte equipamentos danificados com vazamento de bateria. Sempre entregue os materiais completos quando possível.",
+  "acceptedItems": [
+    "Celulares",
+    "Pilhas",
+    "Baterias",
+    "Computadores",
+    "Monitores",
+    "Impressoras",
+    "Cabos"
+  ],
+  "latitude": -10.896540756905216,
+  "longitude": -61.911779649871725,
+  "status": "ABERTO"
+}]
